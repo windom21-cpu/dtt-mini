@@ -25,7 +25,7 @@ dtt-mini/
 
 ローカル作業用クローン: `/home/sk/デスクトップ/dtt-mini/`
 
-なお、ketorus は元々 `windom21-cpu/ketorus` 単独リポジトリだったが、2026-05-02 に `git subtree add` で dtt-mini に取り込み、旧リポジトリは削除済み。履歴はマージコミット `085c276` 以前を辿れば残っている。
+なお、ketorus は元々 `windom21-cpu/ketorus` 単独リポジトリだったが、2026-05-02 に `git subtree add` で dtt-mini に取り込み、旧リポジトリは削除済み。履歴はマージコミット `af7529d` 以前を辿れば残っている。
 
 ---
 
